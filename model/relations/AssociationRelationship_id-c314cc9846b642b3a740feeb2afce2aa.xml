@@ -3,6 +3,9 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Leistung ist Produkt"
     id="id-c314cc9846b642b3a740feeb2afce2aa">
+  <properties
+      key="ISO639_en:Name"
+      value="Service equals Product"/>
   <source
       xsi:type="archimate:BusinessService"
       href="BusinessService_id-2a68f92cf6e6411da6d602100a890ee0.xml#id-2a68f92cf6e6411da6d602100a890ee0"/>
