@@ -2516,6 +2516,18 @@
         xsi:type="archimate:ArchimateDiagramModel"
         href="ArchimateDiagramModel_id-64749ed6c98d46c6b0fcd7f8dbc83a0a.xml#id-64749ed6c98d46c6b0fcd7f8dbc83a0a"/>
   </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-7eee4cc3da8746b2ae3d20a69fec1851">
+    <bounds
+        x="961"
+        y="121"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:Gap"
+        href="Gap_id-243f43b5e9ce4b3b930b8a99863002f8.xml#id-243f43b5e9ce4b3b930b8a99863002f8"/>
+  </children>
   <properties
       key="ISO639_en:Documentation-Link"
       value="https://swiyu-admin-ch.github.io/technology-stack/"/>

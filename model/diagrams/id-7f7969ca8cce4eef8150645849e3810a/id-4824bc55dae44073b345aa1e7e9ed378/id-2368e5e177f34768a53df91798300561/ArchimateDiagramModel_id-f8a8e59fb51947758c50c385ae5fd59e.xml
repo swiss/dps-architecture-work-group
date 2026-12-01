@@ -869,6 +869,18 @@
         width="106"
         height="36"/>
   </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-bdf4bda92d9942549c3724edff1aeccd">
+    <bounds
+        x="603"
+        y="65"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:Gap"
+        href="Gap_id-243f43b5e9ce4b3b930b8a99863002f8.xml#id-243f43b5e9ce4b3b930b8a99863002f8"/>
+  </children>
   <properties
       key="ISO639_en:Documentation-Link"
       value="https://swiyu-admin-ch.github.io/technology-stack/"/>
