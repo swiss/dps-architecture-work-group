@@ -1,0 +1,9 @@
+<archimate:Principle
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Referenzarchitekturen werden nach RADM entwickelt"
+    id="id-f83fa7335b72488980838e0e1fe45134"
+    documentation="RADM (Reference Architecture Development Method) ist keine Referenzarchitektur, sondern eine leichtgewichtige Methode zu deren Entwicklung. Artefakte:&#xA;1 Motivation&#xA;2 Context &amp; Scope&#xA;3 Capability Map&#xA;4 Conceptual Model&#xA;5 Architecture Viewpoints&#xA;6 Architecture Building Blocks (ABBs)&#xA;7 Standards&#xA;8 Reference Scenarios&#xA;9 Traceability&#xA;Über alle Artefakte wird unterschieden, was Implementierungen tun müssen, dürfen und nicht dürfen; lokale Freiheitsgrade werden explizit ausgewiesen.">
+  <properties
+      key="Quelle"
+      value="RADM - Design Science Charter v0.1 (18.08.2026)"/>
+</archimate:Principle>

@@ -2,4 +2,8 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Technologische Referenzarchitekturen Plattform"
     id="id-0c264cf4a1f246a0a52de02ac606d8fd"
-    documentation="Fähigkeiten in technischen Sektoren Plattform&#xA;- Once Only Architektur&#xA;- SSI-Architektur&#xA;&#xA;"/>
+    documentation="Technologische Architekturen (Plattform): Muster zur Lösung technischer Umsetzungsprobleme, neutral von bestimmten technischen Lösungen; realisieren systemlogische Konzepte.&#xA;- Enterprise Integration Patterns&#xA;- Once Only Architektur&#xA;- SSI-Architektur">
+  <properties
+      key="Quelle"
+      value="Verwaltungsübergreifende Gesamtarchitektur (AG Architektur, VG Referenzarchitektur, 28.10.2025)"/>
+</archimate:Grouping>

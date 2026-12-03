@@ -1,11 +1,11 @@
-<archimate:RealizationRelationship
+<archimate:AssociationRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    id="id-0e92311253784bdb9211b108a55b0138">
+    id="id-ef1c1d25413740eabffe67bd837aaf7f">
   <source
-      xsi:type="archimate:Grouping"
-      href="Grouping_id-13fb478eb9624ad1b15af3840234258e.xml#id-13fb478eb9624ad1b15af3840234258e"/>
+      xsi:type="archimate:Principle"
+      href="Principle_id-f83fa7335b72488980838e0e1fe45134.xml#id-f83fa7335b72488980838e0e1fe45134"/>
   <target
       xsi:type="archimate:Grouping"
       href="Grouping_id-2a304200b04f40e0a8d535506e13d7d4.xml#id-2a304200b04f40e0a8d535506e13d7d4"/>
-</archimate:RealizationRelationship>
+</archimate:AssociationRelationship>

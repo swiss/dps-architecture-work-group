@@ -2,4 +2,8 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Systemlogische Referenzarchitekturen"
     id="id-13fb478eb9624ad1b15af3840234258e"
-    documentation="Fähigkeiten in technischen Sektoren&#xA;- Portalarchitektur&#xA;- Nachweis (VC)-Architektur&#xA;- GEVER-Architektur&#xA;- Registerarchitektur&#xA;- IAM-Architektur&#xA;- Datenraum Referenzarchitektur&#xA;- Zustellung Referenzarchitektur&#xA;"/>
+    documentation="Systemlogische Verwaltungsarchitektur (Public-Management-Sicht; allgemeine gesetzliche Vorgaben wie VwVG, EMBAG, DSG, RVOG). Domänenbildung nach Quasar Enterprise, Abhängigkeitslogik ohne Zirkularbezüge:&#xA;- Interaktion: Kundenschalter-/Portalarchitektur&#xA;- Prozess: GEVER-/Geschäftsverwaltungsarchitektur&#xA;- Funktion: IAM-Architektur, Zustellung Referenzarchitektur&#xA;- Daten: Registerarchitektur (fehlt bis anhin)&#xA;- Nachweis (VC)-Architektur (Domänenzuordnung offen)&#xA;Hinweis: Die Datenraum-Referenzarchitektur gehört zur systemlogischen Gesellschaftsarchitektur (Verwaltung, Wissenschaft, Wirtschaft, Zivilgesellschaft).">
+  <properties
+      key="Quelle"
+      value="Verwaltungsübergreifende Gesamtarchitektur (AG Architektur, VG Referenzarchitektur, 28.10.2025)"/>
+</archimate:Grouping>

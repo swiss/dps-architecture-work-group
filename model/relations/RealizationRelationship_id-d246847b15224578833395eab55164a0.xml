@@ -1,0 +1,12 @@
+<archimate:RealizationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-d246847b15224578833395eab55164a0"
+    documentation="Technologische Architekturen werden für die Realisierung von systemlogischen Konzepten benötigt. (Verwaltungsübergreifende Gesamtarchitektur, Kap. Technologische Architekturen)">
+  <source
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-0c264cf4a1f246a0a52de02ac606d8fd.xml#id-0c264cf4a1f246a0a52de02ac606d8fd"/>
+  <target
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-13fb478eb9624ad1b15af3840234258e.xml#id-13fb478eb9624ad1b15af3840234258e"/>
+</archimate:RealizationRelationship>
