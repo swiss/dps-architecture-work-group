@@ -1,0 +1,12 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Angebotskatalog"
+    id="id-193b4e02bdf64c8a8582131ff62fcc6a"
+    documentation="VGA: Beschreibt Angebote aus einer oder mehreren Leistungen; nutzt Register-, Nachweis- und Leistungskatalog und ermittelt aus der Leistungsbeschreibung die benötigten Nachweise oder Registerzugriffe.">
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="muss"/>
+  <properties
+      key="RADM-Artefakt"
+      value="Conceptual Model"/>
+</archimate:BusinessObject>

@@ -1,16 +1,17 @@
 <archimate:Grouping
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="DVS-VC Standards and Profiles"
-    id="id-53f4e326cdac49078fda680a36b66d95">
+    name="DVS-VC Standards"
+    id="id-53f4e326cdac49078fda680a36b66d95"
+    documentation="RADM-Artefakt 7 Standards: Welche Standards und Spezifikationen beschränken oder ermöglichen die Implementierung? (früher NATO Standards and Profiles)">
   <properties
       key="Stereotyp"
       value="GroupingMMB"/>
   <properties
       key="ISO639_de:Name"
-      value="DVS Referenzarchitektur Portale Standards und Profile"/>
+      value="DVS Referenzarchitektur VC Standards"/>
   <properties
       key="ISO639_fr:Name"
-      value="ANS Architecture de référence pour les portails normes et profils"/>
+      value="ANS Architecture de référence VC normes"/>
   <properties
       key="ISO639_de:Documentation-Link"
       value="https://www.nato.int/en/about-us/organization/nato-structure/digital-policy-committee-dpc"/>
@@ -22,8 +23,11 @@
       key="ISO639_fr:Documentation"/>
   <properties
       key="Version"
-      value="Portale 0.1 RA"/>
+      value="DVS-VC 0.1 RA"/>
   <properties
       key="NATO GUIDELINES FOR DESCRIBING REFERENCE ARCHITECTURES AC/322-D(2026)0008"
       value="25, 26, 27, 28, 29"/>
+  <properties
+      key="RADM-Artefakt"
+      value="7 Standards"/>
 </archimate:Grouping>

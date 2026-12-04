@@ -1,0 +1,12 @@
+<archimate:AggregationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-7c77db773ee645889d3ffb9c0ebd55d2"
+    documentation="VGA: Die VC-SSI-Architektur (Arbeitstitel DVS4U) ist eine realisierte Architektur. Sie setzt die systemlogische Architektur von Nachweisen mit einer technologischen SSI-Architektur um.">
+  <source
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-b0a38c8b815d490ca03317b582cf6b5b.xml#id-b0a38c8b815d490ca03317b582cf6b5b"/>
+  <target
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-37da27ef7a8e41f398b8a1fceef21c25.xml#id-37da27ef7a8e41f398b8a1fceef21c25"/>
+</archimate:AggregationRelationship>

@@ -1,4 +1,11 @@
 <archimate:BusinessService
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Kundenschalter"
-    id="id-61dd925ebe4945969f2485b02b307d2c"/>
+    id="id-61dd925ebe4945969f2485b02b307d2c">
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="kann"/>
+  <properties
+      key="RADM-Freiheitsgrad"
+      value="Ausprägung des Kanals (Portal, App, Schalter, Telefon) lokal wählbar"/>
+</archimate:BusinessService>

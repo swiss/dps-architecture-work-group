@@ -30,4 +30,10 @@
   <properties
       key="ISO639_en:Name"
       value="Service"/>
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="muss"/>
+  <properties
+      key="RADM-Artefakt"
+      value="Conceptual Model"/>
 </archimate:BusinessService>

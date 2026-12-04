@@ -2,4 +2,11 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="VC-Katalog"
     id="id-d5093711fbd545f0bff7fbffe6906bf3"
-    documentation="Leistungen und Nachweise"/>
+    documentation="Leistungen und Nachweise">
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="kann"/>
+  <properties
+      key="RADM-Freiheitsgrad"
+      value="VC-Katalog als Ausprägung des Nachweiskatalogs (VC-SSI-Architektur)"/>
+</archimate:BusinessObject>

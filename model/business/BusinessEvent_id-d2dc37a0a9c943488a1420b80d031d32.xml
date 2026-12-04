@@ -1,0 +1,12 @@
+<archimate:BusinessEvent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Antrag"
+    id="id-d2dc37a0a9c943488a1420b80d031d32"
+    documentation="VGA: Der Leistungsbezüger stellt einen Antrag, der eine Leistung auslöst. Ein Antrag ist ein Geschäftsereignis und muss nicht zwingend aus einem Kanal stammen. Bei Annahme durch den Leistungserbringer entsteht der Auftrag.">
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="muss"/>
+  <properties
+      key="RADM-Artefakt"
+      value="Conceptual Model"/>
+</archimate:BusinessEvent>

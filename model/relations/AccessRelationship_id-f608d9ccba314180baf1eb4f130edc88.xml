@@ -1,0 +1,12 @@
+<archimate:AccessRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="steuert und dokumentiert"
+    id="id-f608d9ccba314180baf1eb4f130edc88">
+  <source
+      xsi:type="archimate:BusinessService"
+      href="BusinessService_id-919cbb3d6b29427e8d8381f3f29c3da7.xml#id-919cbb3d6b29427e8d8381f3f29c3da7"/>
+  <target
+      xsi:type="archimate:BusinessObject"
+      href="BusinessObject_id-cca0bb52027c44b3ab8be25b0c1a4d77.xml#id-cca0bb52027c44b3ab8be25b0c1a4d77"/>
+</archimate:AccessRelationship>

@@ -1,0 +1,9 @@
+<archimate:Grouping
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="DVS-VC Conceptual Model"
+    id="id-eeabd53f8e4f493d8fa863319bcdb244"
+    documentation="RADM-Artefakt 4 Conceptual Model: generisches Informationsmodell nach VGA (AG Architektur DVS, 28.10.2025): Leistungsbezüger, Leistungserbringer, Kanal, Angebot, Antrag, Auftrag, Kundenfall, Leistung, Geschäftsfall, Geschäftsverwaltung, Geschäftsobjekt, Register, Nachweis sowie Leistungs-, Nachweis-, Register- und Angebotskatalog.&#xA;Kennzeichnung über das Property «RADM-Verbindlichkeit»: muss = VGA-Begriff, verbindlich; kann = Ausprägung der VC-SSI-Architektur (lokaler Freiheitsgrad, im Property «RADM-Freiheitsgrad» beschrieben); darf nicht = ausgeschlossene Lösung (bisher keine).&#xA;Siehe View «VC-SSI-Architektur – RADM Capability Map und Conceptual Model».">
+  <properties
+      key="RADM-Artefakt"
+      value="4 Conceptual Model"/>
+</archimate:Grouping>

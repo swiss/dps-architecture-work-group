@@ -1,0 +1,12 @@
+<archimate:AccessRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="stellt aus"
+    id="id-836394b26304482381fa90f5a674d393">
+  <source
+      xsi:type="archimate:BusinessService"
+      href="BusinessService_id-2a68f92cf6e6411da6d602100a890ee0.xml#id-2a68f92cf6e6411da6d602100a890ee0"/>
+  <target
+      xsi:type="archimate:BusinessObject"
+      href="BusinessObject_id-0c3fd17e1edf46a4a8a3d9843667da7e.xml#id-0c3fd17e1edf46a4a8a3d9843667da7e"/>
+</archimate:AccessRelationship>

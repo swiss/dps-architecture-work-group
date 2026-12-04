@@ -1,0 +1,12 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Leistungskatalog"
+    id="id-344c1112f78344028b61aa86d83d7b16"
+    documentation="VGA: Beschreibt die Leistungen, deren Bezugspunkte, die benötigten Eingaben und das Ergebnis der Leistung.">
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="muss"/>
+  <properties
+      key="RADM-Artefakt"
+      value="Conceptual Model"/>
+</archimate:BusinessObject>

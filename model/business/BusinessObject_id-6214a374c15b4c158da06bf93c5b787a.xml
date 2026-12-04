@@ -1,0 +1,12 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Registerkatalog"
+    id="id-6214a374c15b4c158da06bf93c5b787a"
+    documentation="VGA: Beschreibt die Geschäftsobjekte (typischer Datenkatalog).">
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="muss"/>
+  <properties
+      key="RADM-Artefakt"
+      value="Conceptual Model"/>
+</archimate:BusinessObject>

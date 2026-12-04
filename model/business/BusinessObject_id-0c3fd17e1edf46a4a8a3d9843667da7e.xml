@@ -1,0 +1,12 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Nachweis"
+    id="id-0c3fd17e1edf46a4a8a3d9843667da7e"
+    documentation="VGA: Nachweise sind verlässliche Bestätigungen von Informationen. Sie werden im Nachweiskatalog beschrieben und von Leistungserbringern (Behörden) ausgestellt, dienen als Input für Leistungen oder gehen aus ihnen hervor und stehen in direktem Bezug zu Geschäftsobjekten in Registern.">
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="muss"/>
+  <properties
+      key="RADM-Artefakt"
+      value="Conceptual Model"/>
+</archimate:BusinessObject>

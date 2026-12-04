@@ -1,0 +1,12 @@
+<archimate:BusinessObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Nachweiskatalog"
+    id="id-d8af4eb27eed467e8b4640d86262f7d7"
+    documentation="VGA: Beschreibt die möglichen Nachweise, die durch Behörden ausgestellt werden. In der VC-SSI-Architektur durch den VC-Katalog spezialisiert.">
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="muss"/>
+  <properties
+      key="RADM-Artefakt"
+      value="Conceptual Model"/>
+</archimate:BusinessObject>

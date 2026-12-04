@@ -1,0 +1,12 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Kanal"
+    id="id-c6db63497a754365ab350a8b7bfe53cd"
+    documentation="VGA (AG Architektur DVS, 28.10.2025): Der Kanal stellt abstrakt einen Dienst dar. Er stellt den Zugang für Leistungsbezüger sicher, beinhaltet eine Kundenfallverwaltung, stellt Angebote bereit; im Kanal wird der Antrag erstellt. Beispiele: App, Portal, E-Mail/Post, physischer Schalter, Telefon (Domäne Interaktion, eCH-0122).">
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="muss"/>
+  <properties
+      key="RADM-Artefakt"
+      value="Conceptual Model"/>
+</archimate:BusinessService>

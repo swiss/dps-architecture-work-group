@@ -2,4 +2,8 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="DVS-VC 0.1 RA"
     id="id-37da27ef7a8e41f398b8a1fceef21c25"
-    documentation="Subject of Interest ist Referenz Architektur for &quot;DVS-VC 0.1&quot;&#xA;VC = Verifiable Credentials"/>
+    documentation="Subject of Interest ist die Referenzarchitektur «DVS-VC 0.1» (VC = Verifiable Credentials), entwickelt nach RADM (Reference Architecture Development Method) mit den Artefakten 1 Motivation, 2 Context &amp; Scope, 3 Capability Map, 4 Conceptual Model, 5 Architecture Viewpoints, 6 ABBs, 7 Standards, 8 Reference Scenarios, 9 Traceability. Vorgaben werden als muss / kann / darf nicht gekennzeichnet; lokale Freiheitsgrade werden explizit ausgewiesen.">
+  <properties
+      key="Methode"
+      value="RADM - Design Science Charter v0.1 (18.08.2026)"/>
+</archimate:Grouping>

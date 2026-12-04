@@ -1,0 +1,13 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="stellt bereit"
+    id="id-fb8be50df853408bad9fbed87ba28a8a"
+    directed="true">
+  <source
+      xsi:type="archimate:BusinessService"
+      href="BusinessService_id-c6db63497a754365ab350a8b7bfe53cd.xml#id-c6db63497a754365ab350a8b7bfe53cd"/>
+  <target
+      xsi:type="archimate:Product"
+      href="Product_id-e70122ca5e394b7d92f0a98aa487b895.xml#id-e70122ca5e394b7d92f0a98aa487b895"/>
+</archimate:AssociationRelationship>

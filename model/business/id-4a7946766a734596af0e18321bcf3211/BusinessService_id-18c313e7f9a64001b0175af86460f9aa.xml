@@ -2,4 +2,11 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Register"
     id="id-18c313e7f9a64001b0175af86460f9aa"
-    documentation="Information zur Zeit über ein Objekt (Lebenszyklus)"/>
+    documentation="Information zur Zeit über ein Objekt (Lebenszyklus)">
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="muss"/>
+  <properties
+      key="RADM-Artefakt"
+      value="Conceptual Model"/>
+</archimate:BusinessService>

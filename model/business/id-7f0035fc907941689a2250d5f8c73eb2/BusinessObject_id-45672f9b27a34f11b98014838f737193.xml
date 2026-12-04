@@ -1,4 +1,11 @@
 <archimate:BusinessObject
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Auftrag"
-    id="id-45672f9b27a34f11b98014838f737193"/>
+    id="id-45672f9b27a34f11b98014838f737193">
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="muss"/>
+  <properties
+      key="RADM-Artefakt"
+      value="Conceptual Model"/>
+</archimate:BusinessObject>

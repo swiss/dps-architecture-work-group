@@ -1,4 +1,11 @@
 <archimate:BusinessService
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Geschäftsverwaltung"
-    id="id-919cbb3d6b29427e8d8381f3f29c3da7"/>
+    id="id-919cbb3d6b29427e8d8381f3f29c3da7">
+  <properties
+      key="RADM-Verbindlichkeit"
+      value="muss"/>
+  <properties
+      key="RADM-Artefakt"
+      value="Conceptual Model"/>
+</archimate:BusinessService>

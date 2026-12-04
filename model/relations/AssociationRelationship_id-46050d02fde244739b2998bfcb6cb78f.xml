@@ -1,0 +1,13 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="nutzt"
+    id="id-46050d02fde244739b2998bfcb6cb78f"
+    directed="true">
+  <source
+      xsi:type="archimate:BusinessObject"
+      href="BusinessObject_id-193b4e02bdf64c8a8582131ff62fcc6a.xml#id-193b4e02bdf64c8a8582131ff62fcc6a"/>
+  <target
+      xsi:type="archimate:BusinessObject"
+      href="BusinessObject_id-6214a374c15b4c158da06bf93c5b787a.xml#id-6214a374c15b4c158da06bf93c5b787a"/>
+</archimate:AssociationRelationship>

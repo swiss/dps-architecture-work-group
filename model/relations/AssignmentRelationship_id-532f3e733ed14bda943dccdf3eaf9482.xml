@@ -1,0 +1,12 @@
+<archimate:AssignmentRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="nimmt Rolle wahr"
+    id="id-532f3e733ed14bda943dccdf3eaf9482">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-7291ec4f6fe64b6cb19c92e46fb4e7c5.xml#id-7291ec4f6fe64b6cb19c92e46fb4e7c5"/>
+  <target
+      xsi:type="archimate:BusinessRole"
+      href="BusinessRole_id-3b9e45ef2d874febaf594c199adac5c8.xml#id-3b9e45ef2d874febaf594c199adac5c8"/>
+</archimate:AssignmentRelationship>

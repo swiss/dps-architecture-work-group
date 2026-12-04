@@ -1,0 +1,13 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="löst aus"
+    id="id-a528e21e969f40a7b658a80c570905e5"
+    directed="true">
+  <source
+      xsi:type="archimate:BusinessEvent"
+      href="BusinessEvent_id-d2dc37a0a9c943488a1420b80d031d32.xml#id-d2dc37a0a9c943488a1420b80d031d32"/>
+  <target
+      xsi:type="archimate:BusinessService"
+      href="BusinessService_id-2a68f92cf6e6411da6d602100a890ee0.xml#id-2a68f92cf6e6411da6d602100a890ee0"/>
+</archimate:AssociationRelationship>

@@ -1,0 +1,13 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="bestätigt"
+    id="id-095ef56784fa460b86354c4794e24df6"
+    directed="true">
+  <source
+      xsi:type="archimate:BusinessObject"
+      href="BusinessObject_id-0c3fd17e1edf46a4a8a3d9843667da7e.xml#id-0c3fd17e1edf46a4a8a3d9843667da7e"/>
+  <target
+      xsi:type="archimate:BusinessObject"
+      href="BusinessObject_id-2c12656a195c4d1296ed7f356f7ca50b.xml#id-2c12656a195c4d1296ed7f356f7ca50b"/>
+</archimate:AssociationRelationship>

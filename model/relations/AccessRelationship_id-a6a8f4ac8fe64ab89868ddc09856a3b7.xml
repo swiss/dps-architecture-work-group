@@ -1,0 +1,12 @@
+<archimate:AccessRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Kundenfallverwaltung"
+    id="id-a6a8f4ac8fe64ab89868ddc09856a3b7">
+  <source
+      xsi:type="archimate:BusinessService"
+      href="BusinessService_id-c6db63497a754365ab350a8b7bfe53cd.xml#id-c6db63497a754365ab350a8b7bfe53cd"/>
+  <target
+      xsi:type="archimate:BusinessObject"
+      href="BusinessObject_id-f90f1ece1b5e4048ab43d03b9a9150da.xml#id-f90f1ece1b5e4048ab43d03b9a9150da"/>
+</archimate:AccessRelationship>
