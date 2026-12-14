@@ -20,6 +20,6 @@ dont't switch branches with archi it doesn't work on MacOS
 1. in CLI add docs to source control with git add docs/
 1. in CLI commit changes to local git with  git commit -m "HTML Report generiert"
 1. in CLI push changes to remote branch git push
-1. in CLI switch branch back to main with git switch 
+1. in CLI switch branch back to main with git switch main
 1. in Archi refresh model with collab plugin
 
