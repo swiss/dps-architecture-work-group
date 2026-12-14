@@ -376,7 +376,7 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-e912044a0d184eeeb2b3a15417184c3c"
-      targetConnections="id-8417dede346940dda7dd6bc90297990c id-48aa29d0daf44b2db246d5f175ba6cbf">
+      targetConnections="id-8417dede346940dda7dd6bc90297990c id-48aa29d0daf44b2db246d5f175ba6cbf id-911c33e037c44687a93fb76eb391371d">
     <bounds
         x="1092"
         y="300"
@@ -529,5 +529,20 @@
         y="576"
         width="349"
         height="31"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-18368dccce9449f58d499ded41d8a632"
+      textAlignment="1"
+      content="Ab wann soll der nicht Happy Path modelliert werden?&#xA;Situativ je nach Bedarf des Portals (Autausch mit anderen Domänen)&#xA;z.B. Verweis auf eCH-0258 Kommunikationsmuster, Vereinbarung Portale mit Verwaltungsverfahren (nachreichen von Informationen)">
+    <sourceConnections
+        id="id-911c33e037c44687a93fb76eb391371d"
+        source="id-18368dccce9449f58d499ded41d8a632"
+        target="id-e912044a0d184eeeb2b3a15417184c3c"/>
+    <bounds
+        x="1044"
+        y="427"
+        width="213"
+        height="102"/>
   </children>
 </archimate:ArchimateDiagramModel>
