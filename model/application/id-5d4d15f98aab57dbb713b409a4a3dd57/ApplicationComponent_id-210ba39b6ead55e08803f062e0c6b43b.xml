@@ -1,0 +1,9 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="ABB-06 Mandanten und Zugriff"
+    id="id-210ba39b6ead55e08803f062e0c6b43b"
+    documentation="Logische Mandantentrennung (eigene DID, Schlüssel, Statuslisten je Behörde), Rollen/Rechte je Schema und Mitarbeiter-Login über AGOV/IAM mit MFA (S10).">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 (21.12.2026)"/>
+</archimate:ApplicationComponent>

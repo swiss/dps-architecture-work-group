@@ -1,0 +1,9 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="ABB-04 Statusdienst"
+    id="id-e1f5c6b7384452fe958621d03b140938"
+    documentation="Führt Widerruf, Sperre und Erneuerung (D1-D3) und pflegt Token Status Lists zur Veröffentlichung im Basisregister (S5).">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 (21.12.2026)"/>
+</archimate:ApplicationComponent>

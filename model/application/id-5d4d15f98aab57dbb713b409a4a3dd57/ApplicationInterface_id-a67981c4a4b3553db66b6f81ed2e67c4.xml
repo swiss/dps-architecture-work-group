@@ -1,0 +1,9 @@
+<archimate:ApplicationInterface
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="S9 Signatur -&gt; HSM/KMS"
+    id="id-a67981c4a4b3553db66b6f81ed2e67c4"
+    documentation="Kryptografische Signaturnutzung über PKCS#11 oder KMS-API ohne Schlüsselexport (ST-14, FIPS 140-3 Level 3 / EN 419221-5).">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 Kap. 10 (21.12.2026)"/>
+</archimate:ApplicationInterface>

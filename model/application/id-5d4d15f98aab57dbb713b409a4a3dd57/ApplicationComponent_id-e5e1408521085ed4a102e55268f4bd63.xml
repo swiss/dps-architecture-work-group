@@ -1,0 +1,9 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Zentraler API-Hub (empfohlen)"
+    id="id-e5e1408521085ed4a102e55268f4bd63"
+    documentation="Gemeinde- oder kantonsweite Integrationsplattform zwischen Fachapplikationen (1..m) und Nachweisverwaltungen (1..n) zur Entkopplung (für Kantone/grössere Gemeinwesen empfohlen; zwingend mTLS/DPoP, Zero-Payload-Logging, keine Zwischenspeicherung).">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 (21.12.2026)"/>
+</archimate:ApplicationComponent>

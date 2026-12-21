@@ -1,0 +1,9 @@
+<archimate:ApplicationInterface
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="S2 Fachanwendung / Zentraler API-Hub / Portal -&gt; Prüfung"
+    id="id-0e14406bdf8f5e58a0e6b24187c1bcbd"
+    documentation="Prüfanfrage erstellen und sitzungsgebundenes Ergebnis abholen (OpenAPI 3, Entwurf ST-13; responseCode im Request-Body, nie als URL-Parameter).">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 Kap. 10 (21.12.2026)"/>
+</archimate:ApplicationInterface>
