@@ -1,0 +1,9 @@
+<archimate:ApplicationInterface
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="S1 Fachanwendung / Zentraler API-Hub -&gt; Ausstellung"
+    id="id-e5f7b6627bc25e25a5d1cf24bc603efb"
+    documentation="Ausstellauftrag, Status, Freigabe, Widerruf, Sperre (OpenAPI 3, Entwurf ST-13). Für Behörden optional (manuelle Ausstellung via Cockpit möglich); für konforme Lösungen ab Konformitätsstufe 2 Muss (AF-02).">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 Kap. 10 (21.12.2026)"/>
+</archimate:ApplicationInterface>

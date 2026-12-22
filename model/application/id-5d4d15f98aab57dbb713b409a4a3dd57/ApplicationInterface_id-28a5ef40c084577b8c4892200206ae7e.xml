@@ -1,0 +1,9 @@
+<archimate:ApplicationInterface
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="S6 I14Y -&gt; Schemadienst"
+    id="id-28a5ef40c084577b8c4892200206ae7e"
+    documentation="Übernahme kanonischer Basis-vct, optionaler vct_subtype, Semantik und Versionsverläufe aus I14Y (kein Laufzeit-Resolver; über CH-Login/AGOV auch für Private zugänglich).">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 Kap. 10 (21.12.2026)"/>
+</archimate:ApplicationInterface>

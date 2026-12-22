@@ -1,0 +1,9 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="ABB-02 Ausstellungsdienst"
+    id="id-a22ddb109ca45d65a3c762758ffe54ae"
+    documentation="Führt Ausstellaufträge aus, erzeugt einmal einlösbare Angebote (Pre-Authorized Code, Transaktionscode) und übergibt Nachweise via OID4VCI 1.0 (S3) an die swiyu-Wallet.">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 (21.12.2026)"/>
+</archimate:ApplicationComponent>

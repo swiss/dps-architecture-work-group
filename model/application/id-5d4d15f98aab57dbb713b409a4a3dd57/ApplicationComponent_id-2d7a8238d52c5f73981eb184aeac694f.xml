@@ -1,0 +1,9 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="ABB-05 Schlüssel und Signatur"
+    id="id-2d7a8238d52c5f73981eb184aeac694f"
+    documentation="Signiert Nachweise und Statuslisten über HSM/KMS (S9, nicht exportierbar), verwaltet did:webvh-Einträge (Änderungsschlüssel bei Behörde oder Vier-Augen-Prinzip + MFA) und Registerzugänge (S5).">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 (21.12.2026)"/>
+</archimate:ApplicationComponent>

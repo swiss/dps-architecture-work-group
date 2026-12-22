@@ -1,0 +1,9 @@
+<archimate:Constraint
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="ST-07: swiyu Trust Protocol 2.0 (idTS, piaTS, pvaTS, piTLS, ncTLS, vqPS)"
+    id="id-d8414fd76d66572dba4dc31987627cc3"
+    documentation="Trust Statements zu Identität (idTS), Ausstellungsberechtigung (piaTS, Prüfung Muss durch prüfende Stelle bei piTLS), Verifier-Berechtigung für geschützte Attribute (pvaTS), Ausschlussliste (ncTLS) und Zweckregistrierung (vqPS).">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 Kap. 11/14 (21.12.2026)"/>
+</archimate:Constraint>

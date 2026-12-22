@@ -1,0 +1,9 @@
+<archimate:ApplicationInterface
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="S7 Schemadienst -&gt; Discovery Catalog (optional)"
+    id="id-8d42dccec8db5b829a5f774c40a265e9"
+    documentation="Optionale Design-Time-API zur Publikation/Entdeckung im Swiss Ecosystem Discovery Catalog (ST-19 offen; keine direkte Laufzeitverbindung zur swiyu-Wallet im MVP).">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 Kap. 10 (21.12.2026)"/>
+</archimate:ApplicationInterface>

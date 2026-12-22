@@ -1,0 +1,9 @@
+<archimate:ApplicationInterface
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="S10 IAM -&gt; Mandanten und Zugriff"
+    id="id-c7255251def859b2aaaa073299f09673"
+    documentation="Authentisierung von Mitarbeitenden im Cockpit über AGOV oder das IAM der Organisation via OIDC mit MFA (ST-11).">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 Kap. 10 (21.12.2026)"/>
+</archimate:ApplicationInterface>

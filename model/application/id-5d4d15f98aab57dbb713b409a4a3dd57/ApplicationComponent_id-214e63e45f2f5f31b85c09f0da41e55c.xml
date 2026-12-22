@@ -1,0 +1,9 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="ABB-03 Prüfdienst"
+    id="id-214e63e45f2f5f31b85c09f0da41e55c"
+    documentation="Verwaltet Prüfprofile (kanonische Basis-vct, vqPS), erzeugt Prüfanfragen (DCQL) und prüft Vorweisungen via OID4VP 1.0 (S4) inkl. Signatur, Status, Gerätebindung, piaTS (Muss bei piTLS) und ncTLS.">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 (21.12.2026)"/>
+</archimate:ApplicationComponent>

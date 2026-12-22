@@ -1,0 +1,9 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="ABB-01 Schemadienst"
+    id="id-94b4be28b1875ffba2a0df233808a18e"
+    documentation="Übernimmt kanonische Basis-vct und optionale vct_subtype aus I14Y (S6), verwaltet Typ-Metadaten (vct_metadata, OCA, vc_schema mit #integrity) und optionale Katalog-Anbindung (S7).">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 (21.12.2026)"/>
+</archimate:ApplicationComponent>

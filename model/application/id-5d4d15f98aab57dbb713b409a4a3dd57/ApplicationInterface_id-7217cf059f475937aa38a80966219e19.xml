@@ -1,0 +1,9 @@
+<archimate:ApplicationInterface
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="S5 Nachweisverwaltung &lt;-&gt; swiyu-Register"
+    id="id-7217cf059f475937aa38a80966219e19"
+    documentation="Bidirektionale Anbindung an das Basisregister (DIDs, Token Status Lists) und das Vertrauensregister (idTS, piaTS, pvaTS, piTLS, ncTLS, vqPS) gemäss swiyu Trust Protocol 2.0.">
+  <properties
+      key="Quelle"
+      value="LO-1 v0.1 Kap. 10 (21.12.2026)"/>
+</archimate:ApplicationInterface>
